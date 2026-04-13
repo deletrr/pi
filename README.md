@@ -1,4 +1,4 @@
-# PI 4 DSM
+# PI 5º DSM
 
 Este projeto consiste em uma aplicação móvel educativa focada no ensino de matemática através de gamificação. O sistema permite que os alunos assistam a aulas, realizem exercícios, acumulem pontos e participem de um ranking competitivo divididos por equipes.
 
